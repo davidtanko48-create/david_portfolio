@@ -1,4 +1,4 @@
-// ---- animated typewriter hero name ----
+
   function splitAnimate(el, delayStart){
     const text = el.textContent;
     el.textContent = '';
@@ -13,7 +13,6 @@
   splitAnimate(document.getElementById('hero-name'), 0.2);
   splitAnimate(document.getElementById('hero-role'), 0.9);
 
-  // ---- scroll reveal ----
   const revealEls = document.querySelectorAll('.reveal');
   const io = new IntersectionObserver((entries)=>{
     entries.forEach(e=>{
@@ -22,7 +21,6 @@
   }, { threshold:0.15 });
   revealEls.forEach(el=>io.observe(el));
 
-  // ---- network background canvas ----
   const canvas = document.getElementById('netbg');
   const ctx = canvas.getContext('2d');
   let w, h, nodes;
